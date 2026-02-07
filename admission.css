@@ -1,0 +1,58 @@
+body {
+    font-style: "Times New Roman",serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+.letter {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 40px;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.logo {
+    width: 120px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.letter-watermark {
+    background: url(images-logo.jpeg) no-repeat center;
+    background-size: contain;
+    opacity: 0.07;
+    position: absolute;
+    top: 50;
+    left: 50;
+    width: 450px;
+    height: 450px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: -1;
+}
+h3 {
+    text-align: center;
+    margin-top: 40px;
+    text-decoration: underline;
+}
+input[type="text"],
+input[type="date"] {
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    font-size: 16px;
+    width: 250px;
+}
+.submit-btn {
+    display: block;
+    margin: 40px auto 0;
+    padding: 12px 30px;
+    font-size: 16px;
+    background: navy;
+    color: azure;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background: #055ec2;
+}

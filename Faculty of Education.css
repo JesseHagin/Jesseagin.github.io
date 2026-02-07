@@ -1,0 +1,122 @@
+h1{
+    text-align: left;
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h4{
+    text-align: left;
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.table-wrapper-left {
+    width: fit-content;
+    float: left;
+    margin: 20px auto;
+}
+.law-courses-table {
+    border-collapse: collapse ;
+    text-align: left;
+}
+.law-courses-table th,
+.law-courses-table td {
+    border: 2px solid #000;
+    padding: 15px 20px;
+    font-size: 12px;
+}
+.course-col {
+    background-color:   #000398;
+    color: white;
+}
+.duration-col {
+    background-color: aqua;
+    color: #05050c;
+}
+.tuition-col {
+    background-color: #080818;
+}
+.law-course-table tr:nth-child(even) td {
+    opacity: 0.95;
+}
+.left-text {
+    text-align: left;
+    color: #000398;
+}
+.circular-frame {
+    width: 200px;
+    height: 20s0px;
+    border-radius: 50%;
+    border: 5px solid #000;
+    object-fit: cover;
+}
+.under-table-text {
+    margin-top: 15px;
+    font-size: 14px;
+    color:#000398
+}
+html {
+    background-color: #080818;
+    color: white;
+}
+html::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url(images/learn.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60%; 
+    clip-path: ellipse(45% 70% at center);
+    z-index: -1;
+}
+.top-right-logo-box {
+    position: absolute;
+    top: 30px;
+    right: 90px;
+    width: 260px;
+    z-index: 1000;
+}
+.logo {
+    width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-bottom: 10px;
+}
+.logo-text {
+    margin: 0px;
+    font-size: 18px;
+    color:aqua;
+    text-align: left;
+    line-height: 1.5;
+    
+}
+.counter-container {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    background-color: rgb(13, 13, 27);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgb(4, 4, 9);
+}
+.counter-box h6 {
+    margin: 2;
+    font-size: 1em;
+    color:white
+}
+.counter {
+    font-size: 1.5em;
+    font-weight: bold;
+    color:aqua;
+    position: fixed;
+}
+.counter :nth-child(2) {
+    bottom: 10px;
+    right: 10px;
+}
+.counter :nth-child(2) {
+    bottom: 10px;
+    left: 10px;
+}

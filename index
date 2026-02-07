@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1.0">
+        <title>capital university</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- Header with logo-->
+         <header class="header">
+            <img src="images/logo.jpeg" alt="capital university logo" class="logo">
+            </header>
+            <!-- main section -->
+             <section class="main">
+             <h1> Captial University</h1>
+             </section>
+             </body>
+             </html>
+             

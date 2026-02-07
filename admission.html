@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1.0">
+        <title>Admissions office</title>
+        <link rel="stylesheet" href="admission.css">
+        </head>
+        <script>
+            function sendToWhatsapp() {
+                const phoneNumber = "256746348444";
+                const message = `APPLICATION FOR ADMISSION - CAPITAL 
+                UNIVERSITY
+                Name:Your Full Name
+                Course Applied For:_____________
+                Intake:_____________
+                I have submitted my application letter for consideration.
+                Thank you.`;
+                
+                const encodedMessage = encodeURLComponent(message);
+                const whatappURL = 'https://wa.me/${phoneNumber}?text=${encodedMessage}';
+                window.open(whatsappURL,"_blank");
+            }
+        </script>
+        <body>
+            <div class="letter-watermark"></div>
+            <div class="letter">
+                <img src="images/logo.jpeg" alt="logo" class="logo">
+                <p><strong><input type="text" placeholder="Full Name"></strong><br>
+                    <input type="telephone" placeholder="Number"><br>
+                    <input type ="email"placeholder="Address"><br>
+                    <p><strong>Date:</strong><input type="date"></p>
+                    <p>The Admissions officer<br>
+                        Capital university<br>
+                        P.O.Box 67896<br>
+                        Kampala, Uganda
+                        </p>
+                        <h3>RE: APPLICATION FOR ADMISSION TO PURSUE A COURSE AT CAPITAL UNIVERSITY</h3>
+                        <p>I am writing to formally apply for admission to <strong>Capital University</strong>to pursue a course <input type="
+                            text" placeholder="Course Name"> for the <input type="text" placeholder="Intake (e.g.August 2026)"></p>
+                            <p>I successfully completed my <input type="text" placeholder="Level of Education"> at <input type="School Name">
+                                I am highly motivated to further my studies in this field.</p>
+                                <p> Capital university is my institution of choice because of its academic excellence,practical learning approach and strong
+                                    values.i believe the knowledge and skills.
+                                    gain will help me achieve my career goals.</p>
+                                    <p>I kindly request your office to consider my application favourably.</p>
+                                    <p> Yours Faithfully</p>
+                                    <p>___________________<br>
+                                        <strong>Your Full Name</strong><br>
+                                        Applicant
+                                        </p>
+                                        </p>
+                                        </div>
+                                        <button class="submit-btn"
+                                            onclick="sendToWhatsapp">Submit Application via Whatsapp</button>
+                                        </body>
+                                        </html>
+            </body>
+            </html>

@@ -1,0 +1,175 @@
+body {
+margin: 0;
+font-family: Arial,Arial, Helvetica, sans-serif;
+color: white;
+}
+.header {
+    position: absolute;
+    top: 1;
+    left: 1;
+    padding: 25px 30px;
+}
+.logo {
+    width: 180px;
+    height: 200px;
+}
+.capital-university {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 25px
+}
+.capital-university h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+.capital-university p {
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 700px;
+}
+.indent {
+    padding-left: 1.5em;
+}
+ul {
+    list-style-type: disc;
+}
+.red-text {
+    color:aqua;
+}
+.blue-text {
+    color:aqua
+}
+.big-text {
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(6, 6, 39);
+    text-align: center;
+}
+h1 {
+    text-align: center;
+}
+.center-text {
+    text-align: center;
+}
+.text-box {
+    background-color:blue;
+    padding: 20px;
+    width: fit-content;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+.logo-container {
+    background-color: rgb(5, 5, 30);
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.text-box {
+    background-color:rgb(90, 8, 8);
+    padding: 15px;
+    width: fit-content;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 150px;
+    margin: 20px;
+}
+.left-box, .right-box {
+    width: 38%;
+    background-color: rgb(3, 3, 42);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(red, green, blue, alpha);
+}
+.big-text {
+    font-size: 2em;
+    color: rgb(3, 3, 34);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+html {
+    background-image: url(images/campus1.jpeg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    color:#fff;
+    background-color: #000;
+}
+.no-underline-link {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.buttons {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+}
+.button {
+    padding: 8px 15px;
+    margin-left: 8px;
+    background:#0c0a25;
+    color:#0c0a25;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form-box {
+    display: none;
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background:#0c0a25;
+    padding: 20px;
+    width: 200px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+.input {
+    width: 100px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.footer {
+    background: #031931;
+    color:white;
+    text-align: center;
+    padding: 20px;
+}
+.social-icons {
+    margin-top: 10px;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color:#1da1f2;
+    transform: scale(1.2);
+}
+.icon {
+    width: 25px;
+    margin: 0 8px;
+}
+
